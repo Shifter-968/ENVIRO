@@ -1,0 +1,13 @@
+# Founder decisions and engineering assumptions
+- New MVP supersedes earlier inventory-heavy scope. Preserve extension points; avoid building POS or inventory now.
+- React JavaScript requested; Express/Postgres/PostGIS chosen as low-complexity complementary stack.
+- Eswatini first, proposed Mbabane/Manzini pilot, expansion gated by coverage.
+- Free consumer access; proposed tier prices and limits configurable after interviews.
+- GPS via explicit browser permission, database distances, AI for intent only; background location deferred.
+- Payment provider approval gate; manual MoMo/EFT reconciliation separate invoice purposes; no merchant commerce checkout.
+- Approximate IronPixel palette and original compass concept; final logo not approved.
+- Merchant contacts direct; no private chat required in MVP.
+- Demo fixtures fictional; environment-specific data clearly marked.
+- M1 discovery coordinates use POST `/api/discover`; approved manual areas come from `area_registry`, never model guesses.
+- Email verification and recovery requests remain disabled until a real delivery integration is available. Tokens must never be exposed in API responses.
+- Saved posts and follows have tenant/user-scoped API endpoints; listing reports require a published business and are reviewed by operators.

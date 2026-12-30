@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: enviro
+      POSTGRES_PASSWORD: enviro_local
+      POSTGRES_DB: enviro
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - enviro_pg:/var/lib/postgresql/data
+      - ./db/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+volumes:
+  enviro_pg:
