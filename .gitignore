@@ -1,5 +1,6 @@
 node_modules/
 dist/
 .env
+server/supabase-ca*.crt
 *.log
 .DS_Store
